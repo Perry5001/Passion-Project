@@ -7,7 +7,7 @@ const guessP = document.querySelector('#guess')
 
 const API_BASE = window.location.hostname.includes("localhost")
   ? "http://localhost:5000"
-  : "https://passion-project-0z09.onrender.com/";
+  : "https://handwriting-analyzer-e146.onrender.com/";
 
 var pixels = []
 var image = []
